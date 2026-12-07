@@ -14,4 +14,8 @@ TIM3 → ADC → DMA → PWM CCR 갱신 및 GPIO 토글; UART로 ADC 값 전송.
 PlatformIO에서 프로젝트 루트를 열고 Build를 실행한다. Proteus 프로젝트는 생성된 `.pio/build/nucleo_f103rb/firmware.elf`를 참조한다.
 
 ## 시연 영상
-YouTube 링크 및 공개 방식: 제출 전 추가 예정.
+YouTube 링크 및 공개 방식: ## 시연 동영상
+
+- YouTube: https://youtu.be/GdwFWjyzkzc
+- 공개 방식: 전체 공개
+- 시연 내용: Proteus 시뮬레이션 및 Nucleo-F103RB 실보드 구동, AD2 측정, ADC·PWM·UART 연동 동작 확인
